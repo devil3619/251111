@@ -1,3 +1,6 @@
+# geopark_app.py
+# Streamlit 지질공원 소개 + 간단 퀴즈 앱 예시 코드
+
 import streamlit as st
 import pandas as pd
 
